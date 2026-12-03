@@ -73,6 +73,10 @@ if (NOT macOS)
 endif ()
 if (macOS)
    set (GCC_COVERAGE_COMPILE_FLAGS "-std=c++23 -stdlib=libc++ ${GCC_COVERAGE_COMPILE_FLAGS}")
+   # txj is a library too, so symbols such as fflAllowedType/fflAllowedBlks
+   # are defined by the final application rather than by libtxj itself.
+   set (CMAKE_SHARED_LINKER_FLAGS
+      "${CMAKE_SHARED_LINKER_FLAGS} -Wl,-undefined,dynamic_lookup")
 endif()   
 
 if (DEFINED _DEBUG)
