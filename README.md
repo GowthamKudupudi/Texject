@@ -198,13 +198,21 @@ treePtr["member1"]= 1;
 
 ## Build and Install
 ```
-git clone --depth=1 -b clang https://github.com/gowthamkudupudi/ferrybase.git
 git clone --depth=1 https://github.com/gowthamkudupudi/logger.git
+
+# it depends on `cImg`, so install it first.
+git clone --depth=1 -b clang https://github.com/gowthamkudupudi/ferrybase.git
+
 git clone --depth=1 https://github.com/gowthamkudupudi/Texject.git
 cd Texject
 mkdir build
+
 cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -B build
-make -j`nproc`
+
+## to build for debugging
+#cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -D_DEBUG=1 -DCMAKE_BUILD_TYPE="Debug" -B build
+
+make -C build -j`nproc`
 
 # Run unit tests. If any fail, raise an issue.
 ./build/testUnits

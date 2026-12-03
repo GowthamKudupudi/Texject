@@ -23,3 +23,5 @@ vgcore.*
 # VS
 .vs/
 install/
+
+tests/data/cntnr1.arr.txj
