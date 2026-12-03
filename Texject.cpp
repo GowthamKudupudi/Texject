@@ -60,15 +60,24 @@ const char Txj_::OBJ_STR[16][15]= {
 };
 const char Txj_::TXJ_EXT[16][4]= {"udf", "bul", "bin", "num", "tim", "str",
 	"xml", "set", "", "arr", "obj", "oob", "lnk", "", "", "nul"};
-map<Txj_*, set<Txj_::TxjIterator> > Txj_::sm_mUpdateObjs;
-set <Txj_::Locker_*> Txj_::Locker_::lockerSet;
-Txj_::Locker_ Txj_::lkr;
-map<Txj_*, Txj_::orphmap> Txj_::orphans;
-shared_mutex Txj_::orphanMtx;
-shared_mutex Txj_::sntncMtx;
-Txj_::TxjRefReg Txj_::refReg;
-set<Txj_*> Txj_::sentenced;
+// These statics are used by every Txj_ constructor/destructor. A global Txj_
+// in another translation unit may be constructed before them when linking
+// statically, so give them the earliest non-reserved initialization priority.
+#if defined(__GNUC__) || defined(__clang__)
+#define TXJ_EARLY_INIT __attribute__((init_priority(101)))
+#else
+#define TXJ_EARLY_INIT
+#endif
+TXJ_EARLY_INIT map<Txj_*, set<Txj_::TxjIterator> > Txj_::sm_mUpdateObjs;
+TXJ_EARLY_INIT set <Txj_::Locker_*> Txj_::Locker_::lockerSet;
+TXJ_EARLY_INIT Txj_::Locker_ Txj_::lkr;
+TXJ_EARLY_INIT map<Txj_*, Txj_::orphmap> Txj_::orphans;
+TXJ_EARLY_INIT shared_mutex Txj_::orphanMtx;
+TXJ_EARLY_INIT shared_mutex Txj_::sntncMtx;
+TXJ_EARLY_INIT Txj_::TxjRefReg Txj_::refReg;
+TXJ_EARLY_INIT set<Txj_*> Txj_::sentenced;
 Txj_ nullTxj(Txj_::NUL);
+#undef TXJ_EARLY_INIT
 
 thread_local Txj_::FeaturedMember tfm;
 thread_local Txj_* tprnt= nullptr;

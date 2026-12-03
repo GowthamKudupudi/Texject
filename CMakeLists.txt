@@ -90,14 +90,13 @@ file(GLOB SOURCES [a-zA-Z0-9_]*.cpp)
 list(FILTER HEADERS EXCLUDE REGEX "^\\..+")
 list(FILTER SOURCES EXCLUDE REGEX "^\\..+")
 list(APPEND HEADERS "config.h.in" ${PROJECT_BINARY_DIR}/config.h)
-include_directories(${PROJECT_BINARY_DIR} ${CMAKE_CURRENT_SOURCE_DIR}
-   ${CMAKE_INSTALL_FULL_INCLUDEDIR}/${Umbrella}
-)
+include_directories(${PROJECT_BINARY_DIR} ${CMAKE_CURRENT_SOURCE_DIR})
 include_directories (
    ".."
    "../logger"
    "../ferrybase"
 )
+include_directories(${CMAKE_INSTALL_FULL_INCLUDEDIR}/${Umbrella})
 link_directories("${CMAKE_INSTALL_FULL_LIBDIR}")
 if (macOS)
    link_directories(/opt/local/lib)
