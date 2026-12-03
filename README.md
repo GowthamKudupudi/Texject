@@ -1,7 +1,6 @@
 <h1>
 <img src="img/Texject.svg" style="height:9mm" align="absmiddle"/> |
-Texject&nbsp; <a href="https://github.com/GowthamKudupudi/Texject"
-style="position:absolute;top:2mm;right:2mm">
+Texject&nbsp; <a href="https://github.com/GowthamKudupudi/Texject">
 <img src="img/github.svg" style="height:10mm" align="absmiddle"/></a>
 </h1>
 
@@ -174,7 +173,7 @@ Sports he play: {"cricket", "badminton", "tt"}
 Gowtham's C++ test 1 score: 8
 Sports he play: {"cricket", "badminton", "tt"}
 ```
-- Texject can be stingified to JSON using `.stringfy(true)` or 
+- Texject can be stringified to JSON using `.stringfy(true)` or 
   `.prettyString(true)` upon which it removes ` | [favlang]` and
   quotes all strings.
 
@@ -199,9 +198,9 @@ treePtr["member1"]= 1;
 
 ## Build and Install
 ```
-git --depth=1 -b clang clone https://github.com/gowthamkudupudi/ferrybase.git
-git --depth=1 clone https://github.com/gowthamkudupudi/logger.git
-git --depth=1 clone https://github.com/gowthamkudupudi/Texject.git
+git clone --depth=1 -b clang https://github.com/gowthamkudupudi/ferrybase.git
+git clone --depth=1 https://github.com/gowthamkudupudi/logger.git
+git clone --depth=1 https://github.com/gowthamkudupudi/Texject.git
 cd Texject
 mkdir build
 cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -B build
@@ -226,3 +225,6 @@ donations are greatly appreciated.
 
 ### <img src="https://assets.nano.org/img/badge-blue.svg" style="width:7mm;position:relative;bottom:-1mm"/> Nano (XNO)
 [nano_3i6jsqrbeyr35yxr1htdhkpfksz7amx77589h13waj3reaziwxrjsk75z8q7](img/xno.png)
+
+### KeyWords
+JSON,C++,fast,parser,data language,database,tables,subscript operator
