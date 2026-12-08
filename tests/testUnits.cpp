@@ -1331,8 +1331,8 @@ static Txj_* makeContainer () {
 		break;
 	case 1: p= new Txj_(Txj_::ARRAY);
 		break;
-	case 2: p= new Txj_(Txj_::SET_TYPE);
-		break;
+	// case 2: p= new Txj_(Txj_::SET_TYPE);
+	// 	break;
 	default: p= new Txj_(Txj_::ORDERED_OBJ);
 		break;
 	}

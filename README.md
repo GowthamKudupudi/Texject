@@ -200,7 +200,8 @@ treePtr["member1"]= 1;
 ```
 git clone --depth=1 https://github.com/gowthamkudupudi/logger.git
 
-# it depends on `cImg`, so install it first.
+# install dependencies from os package manager or from their website
+# cImg: https://cimg.eu/download.html, libxml2 
 git clone --depth=1 -b clang https://github.com/gowthamkudupudi/ferrybase.git
 
 git clone --depth=1 https://github.com/gowthamkudupudi/Texject.git
