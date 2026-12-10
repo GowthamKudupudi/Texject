@@ -226,7 +226,13 @@ sudo make install
 `-ltxj`
 
 ## HomePage
-https://ferryfair.com/texject.html
+https://texject.ferryfair.com
+
+<blockquote class="reddit-embed-bq" style="height:500px" data-embed-showmedia="false" data-embed-theme="dark" data-embed-showedits="false" data-embed-created="2026-12-10T10:24:10.385Z" data-embed-height="240">
+<a href="https://www.reddit.com/r/cpp/comments/1yhfhfd/requesting_comments_on_texject/">Requesting comments on Texject</a><br> by
+<a href="https://www.reddit.com/user/gowtham_k__/">u/gowtham_k__</a> in
+<a href="https://www.reddit.com/r/cpp/">cpp</a>
+</blockquote><script async="" src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
 
 ## Donate!
 If you find Texject useful and would like to support its development,
