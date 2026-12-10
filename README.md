@@ -226,7 +226,7 @@ sudo make install
 `-ltxj`
 
 ## HomePage
-https://ferryfair.com/texject.html
+https://texject.ferryfair.com
 
 ## Donate!
 If you find Texject useful and would like to support its development,
