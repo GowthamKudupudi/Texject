@@ -4,7 +4,7 @@ Texject&nbsp;
 <a href="https://github.com/GowthamKudupudi/Texject">
 <img src="img/github.svg" style="height:10mm" align="absmiddle"/>
 </a>
-<a href="https://www.reddit.com/r/cpp/s/ZwVGfSWFyS">
+<a href="https://www.reddit.com/r/Cplusplus/s/7ceqQUfmMs">
 <img src="img/reddit.svg" style="height:10mm" align="absmiddle"/>
 </a>
 </span></h1>
@@ -36,7 +36,7 @@ lastName: "Doe"
   - `arr`: Array, simple array of Texjects, enclosure: `[]`
   - `set`: Set, duplicate members are discarded, enclosure: `{}`
 - Baic types: numbers, strings, boolean, binary, xml, time stamps.
-- When serialized to JSON, maximum compaible features are put into JSON and
+- When serialized to JSON, maximum compatible features are put into JSON and
   remaining that can not be JSONed are cleanly discarded.
 - **Its fast, lite and thread safe!**
 
@@ -230,7 +230,7 @@ sudo make install
 ## Linker option
 `-ltxj`
 
-## HomePages
+## HomePage
 https://texject.ferryfair.com
 
 ## Donate!
