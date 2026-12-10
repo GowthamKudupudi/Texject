@@ -1,8 +1,13 @@
-<h1>
-<img src="img/Texject.svg" style="height:9mm" align="absmiddle"/> |
-Texject&nbsp; <a href="https://github.com/GowthamKudupudi/Texject">
-<span style="position:absolute;top:2mm;right:2mm"><img src="img/github.svg" style="height:10mm" align="absmiddle"/></a> <a href="https://www.reddit.com/r/cpp/s/ZwVGfSWFyS"><img src="img/reddit.svg" style="height:10mm" align="absmiddle"/></a></span>
-</h1>
+<h1><img src="img/Texject.svg" style="height:9mm" align="absmiddle"/> |
+Texject&nbsp;
+<span style="position:absolute;top:2mm;right:2mm">
+<a href="https://github.com/GowthamKudupudi/Texject">
+<img src="img/github.svg" style="height:10mm" align="absmiddle"/>
+</a>
+<a href="https://www.reddit.com/r/cpp/s/ZwVGfSWFyS">
+<img src="img/reddit.svg" style="height:10mm" align="absmiddle"/>
+</a>
+</span></h1>
 
 **It's not just a fast C++ JSON parser!**
 
