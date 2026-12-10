@@ -1,7 +1,7 @@
 <h1>
 <img src="img/Texject.svg" style="height:9mm" align="absmiddle"/> |
 Texject&nbsp; <a href="https://github.com/GowthamKudupudi/Texject">
-<img src="img/github.svg" style="height:10mm" align="absmiddle"/></a>
+<span style="positon:absolute,top:2mm,right:2mm"><img src="img/github.svg" style="height:10mm" align="absmiddle"/></a> <a href="https://www.reddit.com/r/cpp/s/ZwVGfSWFyS"><img src="img/reddit.svg" style="height:10mm"/></a>
 </h1>
 
 **It's not just a fast C++ JSON parser!**
@@ -26,7 +26,7 @@ firstName: "John",
 lastName: "Doe"
 ```
 - supported containers:
-  - `obj`: Object, order of key value pairs not preserver, enclosure: `[]`
+  - `obj`: Object, order of key value pairs not preserved, enclosure: `[]`
   - `oob`: OrderedOBject, order of pairs is preserverd, enclosure: `{}`
   - `arr`: Array, simple array of Texjects, enclosure: `[]`
   - `set`: Set, duplicate members are discarded, enclosure: `{}`
@@ -225,10 +225,8 @@ sudo make install
 ## Linker option
 `-ltxj`
 
-## pages
-- https://texject.ferryfair.com
-
-- <img src="img/reddit.svg" style="width:7mm;position:relative;bottom:-1mm"/> https://www.reddit.com/r/cpp/s/ZwVGfSWFyS
+## HomePages
+https://texject.ferryfair.com
 
 ## Donate!
 If you find Texject useful and would like to support its development,
