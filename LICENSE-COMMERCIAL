@@ -8,6 +8,32 @@ This Commercial License Agreement ("Agreement") governs the commercial licensing
 
 Texject is also distributed under the GNU General Public License version 3 ("GPLv3"). This Agreement provides an alternative license for Licensees that require proprietary use, proprietary distribution, or other rights not desired under the GPLv3.
 
+## Contributor Revenue Sharing
+
+A portion of the revenue received by the Licensor under this Commercial
+License shall be distributed among contributors whose Pull Requests (PRs) have
+been accepted and merged into Texject.
+
+Each contributor's share shall be determined proportionally based on the
+influence, significance, quality, and lasting impact of their contributions to
+Texject, including but not limited to:
+
+- Introduction of new features and capabilities;
+- Performance and scalability improvements;
+- Security and reliability improvements;
+- Architectural and algorithmic contributions;
+- Bug fixes and maintenance;
+- Documentation, testing, and interoperability improvements.
+
+The influence of each contribution may be periodically reassessed as Texject
+evolves.
+
+The Licensor shall administer the revenue-sharing mechanism in a fair and
+transparent manner.
+
+Such distributions shall not confer equity, ownership, voting rights, or
+partnership interests in Texject or the Licensor's business.
+
 ---
 
 ## 1. Definitions

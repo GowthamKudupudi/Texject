@@ -31,10 +31,10 @@ firstName: "John",
 lastName: "Doe"
 ```
 - supported containers:
-  - `obj`: Object, order of key value pairs not preserved, enclosure: `[]`
-  - `oob`: OrderedOBject, order of pairs is preserverd, enclosure: `{}`
-  - `arr`: Array, simple array of Texjects, enclosure: `[]`
-  - `set`: Set, duplicate members are discarded, enclosure: `{}`
+  - `obj`: Object, order of key value pairs not retained; enclosure: `{}`
+  - `oob`: OrderedOBject, order of pairs is preserverd; enclosure: `[]`
+  - `arr`: Array, simple array of Texjects; enclosure: `[]`
+  - `set`: Set, duplicate members are discarded; enclosure: `{}`
 - Baic types: numbers, strings, boolean, binary, xml, time stamps.
 - When serialized to JSON, maximum compatible features are put into JSON and
   remaining that can not be JSONed are cleanly discarded.
@@ -237,10 +237,10 @@ https://texject.ferryfair.com
 If you find Texject useful and would like to support its development,
 donations are greatly appreciated.
 
-### <img src="https://www.getmonero.org/img/logo-list.svg" style="width:7mm;position:relative;bottom:-1mm"/> Monero (XMR)
+<img src="https://www.getmonero.org/img/logo-list.svg" style="width:7mm;position:relative;bottom:-1mm"/> XMR
 [89cLTvnbX5SYpKKcHycAfYRGMZBEJ1VKQ1YorAE4gjQb4SE4XKLTomTZcwJrhdr4B5SWcDa63vJgD8HvcBeusHvZ97hUiSY](img/xmr.png)
 
-### <img src="https://assets.nano.org/img/badge-blue.svg" style="width:7mm;position:relative;bottom:-1mm"/> Nano (XNO)
+<img src="https://assets.nano.org/img/badge-blue.svg" style="width:7mm;position:relative;bottom:-1mm"/> XNO
 [nano_3i6jsqrbeyr35yxr1htdhkpfksz7amx77589h13waj3reaziwxrjsk75z8q7](img/xno.png)
 
 ### KeyWords
