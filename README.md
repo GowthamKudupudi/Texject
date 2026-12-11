@@ -31,10 +31,10 @@ firstName: "John",
 lastName: "Doe"
 ```
 - supported containers:
-  - `obj`: Object, order of key value pairs not preserved, enclosure: `[]`
-  - `oob`: OrderedOBject, order of pairs is preserverd, enclosure: `{}`
-  - `arr`: Array, simple array of Texjects, enclosure: `[]`
-  - `set`: Set, duplicate members are discarded, enclosure: `{}`
+  - `obj`: Object, order of key value pairs not retained; enclosure: `{}`
+  - `oob`: OrderedOBject, order of pairs is preserverd; enclosure: `[]`
+  - `arr`: Array, simple array of Texjects; enclosure: `[]`
+  - `set`: Set, duplicate members are discarded; enclosure: `{}`
 - Baic types: numbers, strings, boolean, binary, xml, time stamps.
 - When serialized to JSON, maximum compatible features are put into JSON and
   remaining that can not be JSONed are cleanly discarded.
