@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-   viewBox="0 0 272 336" width="272" height="336">
-   <g transform="translate(16 16)">
-      <g fill="none" stroke="#48d1f2" stroke-width="23" stroke-linecap="round"
-         stroke-linejoin="round">
-         <path d="M78 0 C48 0 41 19 41 47
-            L41 107 C41 134 27 147 0 152
-            C27 157 41 170 41 197
-            L41 257 C41 285 48 304 78 304"/>
-         <path d="M160 0 C190 0 197 19 197 47
-            L197 107 C197 134 211 147 238 152
-            C211 157 197 170 197 197
-            L197 257 C197 285 190 304 160 304"/>
+<svg xmlns= "http://www.w3.org/2000/svg"
+   viewBox= "0 0 256 256" width= "256" height= "256">
+   <g transform= "translate(0 0)">
+      <g fill= "none" stroke= "#48d1f2" stroke-width= "16"
+         stroke-linecap= "round" stroke-linejoin= "round">
+         <g id= "LeftBrace">
+            <path id= "LeftBraceTop" d= "
+               m96 8 c-30 0 -37 19 -37 56 l0 20 c0 27 -14 40 -41 44"/>
+            <use id= "LeftBraceBottom" href= "#LeftBraceTop"
+               transform= "translate(0 256) scale(1 -1)"/>
+         </g>
+			<use id= "RightBrace" href= "#LeftBrace"
+				transform= "translate(256 0) scale(-1 1)"/>
       </g>
       <g fill="#E18A36">
-         <circle cx="119" cy="101" r="17"/>
-         <circle cx="119" cy="203" r="17"/>
+			<circle cx= "128" cy= "80" r= "16"/>
+			<circle cx= "128" cy= "176" r= "16"/>
       </g>
    </g>
 </svg>

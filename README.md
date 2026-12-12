@@ -25,12 +25,12 @@ Texjects are JSON-like data files with extensions such as `.txj`, `.obj.txj`, `.
 	lastName: "Doe"
 }
 ```
-- this can also be written into the file `example.obj.txj` as:
+- This can also be written into the file `example.obj.txj` as:
 ```
 firstName: "John",
 lastName: "Doe"
 ```
-- supported containers:
+- Supported containers:
   - `obj`: Object, order of key value pairs not retained; enclosure: `{}`
   - `oob`: OrderedOBject, order of pairs is preserverd; enclosure: `[]`
   - `arr`: Array, simple array of Texjects; enclosure: `[]`
@@ -233,7 +233,7 @@ sudo make install
 ## HomePage
 https://texject.ferryfair.com
 
-## Donate!
+## Buy me a cofee!
 If you find Texject useful and would like to support its development,
 donations are greatly appreciated.
 
