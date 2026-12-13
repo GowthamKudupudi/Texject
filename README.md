@@ -244,4 +244,4 @@ donations are greatly appreciated.
 [nano_3i6jsqrbeyr35yxr1htdhkpfksz7amx77589h13waj3reaziwxrjsk75z8q7](img/xno.png)
 
 ### KeyWords
-JSON,C++,fast,parser,thread-safe,data-language,database,tables,subscript operator
+JSON,C++,fast,parser,thread-safe,data-language,database,tables,subscript-operator
