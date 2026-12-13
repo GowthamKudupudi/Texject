@@ -19,14 +19,14 @@ The name Texject is coined from "text object".
 Texjects are JSON-like data files with extensions such as `.txj`, `.obj.txj`, `.arr.txj`, `.set.txj`, `.oob.txj`, `.num.txj`, `.str.txj`, and more.
 
 - `example.txj`:
-```
+```TXJ
 {
 	firstName: "John",
 	lastName: "Doe"
 }
 ```
 - This can also be written into the file `example.obj.txj` as:
-```
+```TXJ
 firstName: "John",
 lastName: "Doe"
 ```
@@ -85,7 +85,7 @@ string Emp3= employees[2].prettyString(true);
 cout<< "Employee 3: "<< Emp3<< endl;
 ```
 - Output:
-```
+```JSON
 Employee 3: {
 	"firstName": "Peter",
 	"lastName": "Jones"
@@ -119,7 +119,7 @@ comp.save();
 
 ## The Texject:
 - `Employee.oob.txj`:
-```txj
+```TXJ
 name: "Gowtham",
 "id": 1729,
 isProgrammer: true,
@@ -193,7 +193,7 @@ Sports he play: {"cricket", "badminton", "tt"}
 - Handle the Texjects with shared pointer `TxjP_`, just use `TxjP_` in place 
   of `Txj_`.
 - C++:
-```
+```CPP
 TxjP_ treePtr();
 treePtr["member1"]= 1;
 ```
@@ -202,7 +202,7 @@ treePtr["member1"]= 1;
   inserting, copying, deleting objects in a `Texject` tree.
 
 ## Build and Install
-```
+```BASH
 git clone --depth=1 https://github.com/gowthamkudupudi/logger.git
 
 # install dependencies from os package manager or from their website
