@@ -38,7 +38,7 @@ lastName: "Doe"
 - Baic types: numbers, strings, boolean, binary, xml, time stamps.
 - When serialized to JSON, maximum compatible features are put into JSON and
   remaining that can not be JSONed are cleanly discarded.
-- **Its fast, lite and thread safe!**
+- **Its fast, lite and thread-safe!**
 
 ## Parsing simple json:
 - simple.json:
@@ -244,4 +244,4 @@ donations are greatly appreciated.
 [nano_3i6jsqrbeyr35yxr1htdhkpfksz7amx77589h13waj3reaziwxrjsk75z8q7](img/xno.png)
 
 ### KeyWords
-JSON,C++,fast,parser,data language,database,tables,subscript operator
+JSON,C++,fast,parser,thread-safe,data-language,database,tables,subscript operator

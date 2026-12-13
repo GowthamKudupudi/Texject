@@ -13,8 +13,9 @@
 				transform= "translate(256 0) scale(-1 1)"/>
       </g>
       <g fill="#E18A36">
-			<circle cx= "128" cy= "80" r= "16"/>
-			<circle cx= "128" cy= "176" r= "16"/>
+			<circle id="ColonTop" cx= "128" cy= "80" r= "16"/>
+			<use id="ColonBottom" href="#ColonTop"
+            transform= "translate(0,256) scale(1,-1)"/>
       </g>
    </g>
 </svg>
