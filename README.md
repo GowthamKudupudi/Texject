@@ -213,10 +213,10 @@ git clone --depth=1 https://github.com/gowthamkudupudi/Texject.git
 cd Texject
 mkdir build
 
-cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -B build
+cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -DLINKAGE=DYNAMIC -B build
 
 ## to build for debugging
-#cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -D_DEBUG=1 -DCMAKE_BUILD_TYPE="Debug" -B build
+#cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -DLINKAGE=DYNAMIC -D_DEBUG=1 -DCMAKE_BUILD_TYPE="Debug" -B build
 
 make -C build -j`nproc`
 
@@ -233,7 +233,7 @@ sudo make install
 ## HomePage
 https://texject.ferryfair.com
 
-## Buy me a cofee!
+## Buy me a coffee!
 If you find Texject useful and would like to support its development,
 donations are greatly appreciated.
 
