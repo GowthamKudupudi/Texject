@@ -3,6 +3,7 @@
 #include<vector>
 #include<ferrybase/mystdlib.h>
 #include<Texject.h>
+#include <logger.h>
 using namespace std;
 
 int child_exit_status=0;

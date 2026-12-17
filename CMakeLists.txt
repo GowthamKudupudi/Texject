@@ -126,6 +126,44 @@ set_target_properties(${PROJECT_NAME}
    SOVERSION ${VERSION_MAJOR}
 )
 target_link_libraries(${PROJECT_NAME} logger ferrybase)
+
+# Build dependencies with independently discardable function/data sections.
+if (LINKAGE STREQUAL "STATIC")
+	if (NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
+		message(FATAL_ERROR "Selective bundling requires GNU/Linux")
+	endif ()
+	foreach (section_target txj logger ferrybase)
+		target_compile_options(${section_target} PRIVATE
+			-ffunction-sections -fdata-sections)
+	endforeach ()
+	foreach (dependency logger ferrybase)
+		if (NOT TARGET ${dependency})
+			message(FATAL_ERROR "Bundling txj requires target ${dependency}")
+		endif ()
+		get_target_property(dependency_type ${dependency} TYPE)
+		if (NOT dependency_type STREQUAL "STATIC_LIBRARY")
+			message(FATAL_ERROR "Bundling txj requires static ${dependency}")
+		endif ()
+	endforeach ()
+
+	# Recreate txj's archive before merging whenever a dependency changes.
+	set_property(TARGET txj APPEND PROPERTY LINK_DEPENDS
+		"$<TARGET_FILE:logger>" "$<TARGET_FILE:ferrybase>")
+	set(bundle_script "${CMAKE_CURRENT_SOURCE_DIR}/cmake/BundleStatic.cmake")
+	set_property(TARGET txj APPEND PROPERTY LINK_DEPENDS "${bundle_script}")
+	# Check the archive before replacing the ordinary txj archive.
+	add_custom_command(TARGET txj POST_BUILD
+		COMMAND "${CMAKE_COMMAND}"
+			"-DNM=${CMAKE_NM}" "-DLD=${CMAKE_LINKER}"
+			"-DOBJCOPY=${CMAKE_OBJCOPY}"
+			"-DAR=${CMAKE_AR}"
+			"-DTXJ=$<TARGET_FILE:txj>"
+			"-DLOGGER=$<TARGET_FILE:logger>"
+			"-DBASE=$<TARGET_FILE:ferrybase>"
+			-P "${bundle_script}"
+		COMMENT "Bundling reachable logger/ferrybase sections into libtxj"
+		VERBATIM)
+endif ()
 install(TARGETS ${PROJECT_NAME} DESTINATION ${CMAKE_INSTALL_LIBDIR})
 install(FILES ${HEADERS} DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/${Umbrella})
 install(FILES "${PROJECT_BINARY_DIR}/config.h"

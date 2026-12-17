@@ -9,10 +9,14 @@
 #define MAX_ORDERED_MEMBERS 1000
 #define MAX_MEM_ITER_UPDATE 100
 
-#include "config.h"
-#include <logger.h>
-#include <ferrybase/FerryTimeStamp.h>
-#include <ferrybase/mystdlib.h>
+#if defined(_WIN64) || defined(_WIN32)
+#define TXJ_EXPORT __declspec(dllexport)
+#else
+#define TXJ_EXPORT
+#endif
+#include <sys/types.h>
+
+class FerryTimeStamp;
 #include <string>
 #include <iostream>
 #include <vector>
@@ -47,7 +51,7 @@ typedef set<Txj_*, FFPtrCmp> ffset;
 typedef map<ccp, Txj_*> ffmap;
 typedef vector<Txj_*> ffvec;
 
-class DLLExport Txj_ {
+class TXJ_EXPORT Txj_ {
 public:
 	
 	enum OBJ_TYPE : uint8_t {
@@ -672,9 +676,10 @@ public:
 	 */
 	Txj_* answerString (Txj_& queryObject);
 	
+	Txj_* answerObject(Txj_* queryObject, TxjPObj* pObj = nullptr);
 	Txj_* answerObject (
-		Txj_* queryObject, TxjPObj* pObj= nullptr,
-		FerryTimeStamp lastUpdateTime= FerryTimeStamp(), Txj_* ao= nullptr
+		Txj_* queryObject, TxjPObj* pObj,
+		FerryTimeStamp lastUpdateTime, Txj_* ao= nullptr
 	);
 	void erase (const string& name);
 	void erase (int index);
@@ -727,12 +732,9 @@ public:
 		if (this== &nullTxj) return *this;
 		lock();
 		strNewMem();
-		if(isQType(UPDATE)){
-			FeaturedMember fm= getFeaturedMember(FM_UPDATE_TIMESTAMP);
-			fm.m_pTimeStamp->update();
-		}
+		updateAssignmentTimestamp();
 		freeObj ();
-		flDbg(TXJ_L2, "size:%d", sizeof(T));
+		logBinarySize(TXJ_L2, sizeof(T));
 		size= sizeof (T);
 		val.vptr= (uint8_t*)malloc(size);
 		(T&)(*val.vptr)= t;
@@ -761,11 +763,11 @@ public:
 	
 	template<typename T>
 	operator T& () {
-		flDbg(TXJ_MAIN, "size:%d", sizeof(T));
+		logBinarySize(TXJ_MAIN, sizeof(T));
 		if ((isType(BINARY) && size==sizeof(T)) || isType(VPTR)) {
 			return *reinterpret_cast<T*> (val.vptr);
 		} else {
-			flErr(TXJ_MAIN, "Illegal cast! Type miss match");
+			logBinaryCastError();
 			return *reinterpret_cast<T*>(val.vptr);
 		}
 	}
@@ -782,6 +784,9 @@ public:
 		TxjPObj* pObj= NULL
 	);
 private:
+	void updateAssignmentTimestamp();
+	static void logBinarySize(unsigned int block, std::size_t bytes);
+	static void logBinaryCastError();
 	mutable uint32_t flags= 0;
 	FeaturedMember	m_uFM;
 	static int getIndent (const char* ffjson, int* ci, int indent);

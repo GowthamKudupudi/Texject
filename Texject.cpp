@@ -9,6 +9,7 @@
  * To do:
  * 1. remove escape characters from string
  */
+#include "config.h"
 #include <string>
 #ifndef __APPLE__
 #ifndef __MACH__
@@ -38,7 +39,27 @@
 
 #include "Texject.h"
 
+// Applications may override these defaults with strong global definitions.
+FF_LOG_TYPE fflAllowedType __attribute__((weak)) =
+	static_cast<FF_LOG_TYPE>(0);
+unsigned int fflAllowedBlks __attribute__((weak)) = 0;
+
 using namespace std;
+
+void Txj_::updateAssignmentTimestamp() {
+	if (isQType(UPDATE)) {
+		FeaturedMember fm = getFeaturedMember(FM_UPDATE_TIMESTAMP);
+		fm.m_pTimeStamp->update();
+	}
+}
+
+void Txj_::logBinarySize(unsigned int block, std::size_t bytes) {
+	flDbg(block, "size:%zu", bytes);
+}
+
+void Txj_::logBinaryCastError() {
+	flErr(TXJ_MAIN, "Illegal cast! Type miss match");
+}
 
 const char Txj_::OBJ_STR[16][15]= {
 	"UNDEFINED",
@@ -4392,6 +4413,10 @@ string Txj_::queryString () {
 	} else {
 		return "";
 	}
+}
+
+Txj_* Txj_::answerObject(Txj_* queryObject, TxjPObj* pObj) {
+	return answerObject(queryObject, pObj, FerryTimeStamp(), nullptr);
 }
 
 Txj_* Txj_::answerObject (
