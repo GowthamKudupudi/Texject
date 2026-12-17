@@ -213,10 +213,12 @@ git clone --depth=1 https://github.com/gowthamkudupudi/Texject.git
 cd Texject
 mkdir build
 
-cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -DLINKAGE=DYNAMIC -B build
+cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -B build
 
 ## to build for debugging
-#cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -DLINKAGE=DYNAMIC -D_DEBUG=1 -DCMAKE_BUILD_TYPE="Debug" -B build
+#cmake -G "Unix Makefiles" -DBUILD_TESTING=1 -D_DEBUG=1 -DCMAKE_BUILD_TYPE="Debug" -B build
+
+## use -DLINKAGE=DYNAMIC to create shared library instead of static lib
 
 make -C build -j`nproc`
 
