@@ -1,5 +1,6 @@
-<h1><img src="img/Texject.svg" style="height:9mm" align="absmiddle"/> |
-Texject&nbsp;
+<h1><img src="img/Texject.svg" style="height:9mm" align="absmiddle"/>
+<span class="hljs-inheritance">|</span>
+Texject
 <span style="position:absolute;top:2mm;right:2mm">
 <a href="https://github.com/GowthamKudupudi/Texject">
 <img src="img/github.svg" style="height:10mm" align="absmiddle"/>

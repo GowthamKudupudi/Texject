@@ -1,0 +1,10 @@
+/* Texject inheritance and matching Texject/JSON literal colors. */
+.hljs-inheritance {
+	color: #ff4545;
+	text-shadow: 0 0 3px #ff2020, 0 0 7px rgba(255, 0, 0, 0.75);
+}
+code.language-texject .hljs-literal,
+code.language-txj .hljs-literal,
+code.language-json .hljs-literal {
+	color: #ffa657;
+}
