@@ -1,4 +1,4 @@
-<h1 style="font-size:8mm;margin:0mm;"><img align="absmiddle" style="height:9mm;position:relative;top:2.4mm;" src="img/Texject.svg"/>
+<h1 style="font-size:8mm;margin:0mm;"><img align="absmiddle" style="height:9mm;" src="img/Texject.svg"/>
 <span class="hljs-inheritance">|</span>
 Texject
 <span style="position: absolute;top:3mm;right:2mm;" align="absmiddle">
