@@ -1,11 +1,12 @@
-<h1><img id="logo" src="img/Texject.svg"/>
+<h1 style="font-size:8mm;margin:0mm;">
+<img style="height:9mm;position:relative;top:2.4mm;" src="img/Texject.svg"/>
 <span class="hljs-inheritance">|</span>
 Texject
-<span id="pages">
+<span style="position: absolute;top:3mm;right:2mm;">
 <a href="https://github.com/GowthamKudupudi/Texject">
-	<img src="img/github.svg"/></a>
+	<img src="img/github.svg" style="height:10mm;vertical-align:middle;"/></a>
 <a href="https://www.reddit.com/r/Cplusplus/s/7ceqQUfmMs">
-	<img src="img/reddit.svg"/></a>
+	<img src="img/reddit.svg" style="height:10mm;vertical-align:middle;"/></a>
 </span></h1>
 
 **It's not just a fast C++ JSON parser!**
@@ -244,19 +245,5 @@ donations are greatly appreciated.
 <img src="https://assets.nano.org/img/badge-blue.svg" style="width:7mm;position:relative;bottom:-1mm"/> XNO
 [nano_3i6jsqrbeyr35yxr1htdhkpfksz7amx77589h13waj3reaziwxrjsk75z8q7](img/xno.png)
 
-<style>
-h1 {
-	font-size: 8mm; margin: 0mm;
-}
-#logo {
-	height: 9mm; position: relative; top: 2.4mm;
-}
-#pages {
-	position: absolute; top: 3mm; right: 2mm;
-}
-#pages img {
-	height: 10mm; vertical-align: middle;
-}
-</style>
 ### KeyWords
 JSON,C++,fast,parser,thread-safe,data-language,database,tables,subscript-operator
