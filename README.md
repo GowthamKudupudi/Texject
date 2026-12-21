@@ -1,12 +1,11 @@
-<h1 style="font-size:8mm;margin:0mm;">
-<img style="height:9mm;position:relative;top:2.4mm;" src="img/Texject.svg"/>
+<h1 style="font-size:8mm;margin:0mm;"><img align="middle" style="height:9mm;position:relative;top:2.4mm;" src="img/Texject.svg"/>
 <span class="hljs-inheritance">|</span>
 Texject
-<span style="position: absolute;top:3mm;right:2mm;">
+<span style="position: absolute;top:3mm;right:2mm;" align="middle">
 <a href="https://github.com/GowthamKudupudi/Texject">
-	<img src="img/github.svg" style="height:10mm;vertical-align:middle;"/></a>
+	<img src="img/github.svg" style="height:10mm;"/></a>
 <a href="https://www.reddit.com/r/Cplusplus/s/7ceqQUfmMs">
-	<img src="img/reddit.svg" style="height:10mm;vertical-align:middle;"/></a>
+	<img src="img/reddit.svg" style="height:10mm;;"/></a>
 </span></h1>
 
 **It's not just a fast C++ JSON parser!**
